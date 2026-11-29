@@ -16,8 +16,5 @@ Alta de Proveedores: proyecto en Python orientado a la simulación de procesos, 
 Estudiando programación en la UTN.
 Ampliando mis conocimientos en desarrollo web y bases de datos.
 Trabajando en nuevos proyectos para seguir fortaleciendo mis habilidades.
-📫 Contacto
-LinkedIn: www.linkedin.com/in/martina-fernandez-dev
-Email: martufn@gmail.com
 
 Siempre aprendiendo y buscando nuevos desafíos en tecnología.
